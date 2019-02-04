@@ -12,7 +12,7 @@
 4. Le client peux envoyer des requêtes préalablement crypté avec la clé, le serveur répondra également en crypté
 
 # Requêtes
-Le requêtes ce présente sous les formes suivante : 
+Le requêtes ce présente sous les formes suivante :</br>
 Classe|Fonction
 Classe|Fonction=Valeur
 
