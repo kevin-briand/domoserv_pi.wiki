@@ -56,7 +56,7 @@ QString Encrypt(QString text)
     return crypt;
 }
 ```
-#Fonction Décryptage
+# Fonction Décryptage
 ```C++
 QString Decrypt(QString text)
 {
