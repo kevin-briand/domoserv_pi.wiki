@@ -14,4 +14,4 @@ Le requêtes ce présente sous les formes suivante :
 # Requêtes Disponible
 [Gestionnaire Chauffage](https://github.com/firedream89/domoserv_pi/wiki/Gestionnaire-chauffage)
 
-La classe est disponible [ici](https://github.com/firedream89/cryptofire)
+La classe de cryptage est disponible [ici](https://github.com/firedream89/cryptofire)
