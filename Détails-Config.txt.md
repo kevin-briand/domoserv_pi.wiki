@@ -30,12 +30,22 @@ Interval ping=30000 **Temps entre chaque recherche d'hôte en ms**
 GPIO Zone1 Eco=0 
 **Défini le port GPIO pour la zone 1 mode Eco**
 
-GPIO Zone1 HorsGel=1
-GPIO Zone2 Eco=2
-GPIO Zone2 HorsGel=3
-GPIO Inverser On/Off=TRUE
-Compteur Actif=FALSE
-Heures creuses Actif=FALSE
-GPIO Impulsion Compteur=4
-GPIO Heures creuses=5
-Wh/impulsion=1
+GPIO Zone1 HorsGel=1 **Défini le port GPIO pour la zone 1 mode Hors gel**
+
+GPIO Zone2 Eco=2 **Défini le port GPIO pour la zone 2 mode Eco**
+
+GPIO Zone2 HorsGel=3 **Défini le port GPIO pour la zone 2 mode Hors gel**
+
+GPIO Inverser On/Off=TRUE **Inverse les ports GPIO, si Vrai, On = Off et Off = On**
+
+Compteur Actif=FALSE **Active/Désactive l'enregistrement de la consommation**
+
+Heures creuses Actif=FALSE **Active/Désactive le GPIO Heure creuse**
+
+GPIO Impulsion Compteur=4 **Défini le port GPIO pour l'entrée du comptage**
+
+GPIO Heures creuses=5 **Défini le port GPIO pour l'entrée des heures creuses**
+
+Wh/impulsion=1 **Défini à combien de Watt/heure correspond une impulsion du compteur**
+
+Prog=
