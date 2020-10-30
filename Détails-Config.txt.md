@@ -48,4 +48,14 @@ GPIO Heures creuses=5 **Défini le port GPIO pour l'entrée des heures creuses**
 
 Wh/impulsion=1 **Défini à combien de Watt/heure correspond une impulsion du compteur**
 
-Prog=
+Prog= Jour=01 Heure=17:00 Zone=0 Etat=Confort **Défini une programmation horaire(jour 01 à 07, zone 0 = Zone1 1 = Zone 2, Etat = Confort ou Eco)**
+
+Ip=192.168.1.25 **Défini un hôte qui servira au passage en Confort**
+
+## {TEMPERATURE}
+Temp= Exterieur=28-011316560aad **Défini une sonde de température extérieur**
+
+Temp= Interieur=28-011316101448 **Défini une sonde de température intérieur**
+
+Disponible=28-011316101448 (t=20 degrés Celcius) **Affiche les sondes de température disponible**
+
